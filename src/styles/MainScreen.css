@@ -1,0 +1,21 @@
+.main-screen {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 60vh;
+  border: 1px solid var(--border);
+  background: var(--bg-base);
+}
+
+.main-screen__content {
+  flex: 1;
+  min-height: 12rem;
+  overflow: hidden;
+}
+
+.main-screen__footer {
+  flex-shrink: 0;
+  padding: 12px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-base);
+}
